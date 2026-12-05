@@ -8,6 +8,10 @@ class Address1 {
 		this.city = city;
 	}
 
+	public Address1(Address1 address) {
+		this.city=address.city;
+	}
+
 }
 
 class Customer {
@@ -25,7 +29,7 @@ class Customer {
 	public Customer(Customer c) {
 		this.eid = c.eid;
 		this.ename = c.ename;
-		this.address = new Address1(c.address.city);
+		this.address = new Address1(c.address);
 	}
 
 }
