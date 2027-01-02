@@ -12,6 +12,8 @@ public class TestPredicate02 {
 		System.out.println(p1.test(60000.00));
 		
 		
+		
+		
 	}
 
 }
